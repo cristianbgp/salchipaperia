@@ -1,0 +1,19 @@
+{
+  "name": "salchipaperia",
+  "version": "0.0.1",
+  "description": "salchipaperIA",
+  "repository": "git@github.com:cristianbgp/salchipaperia.git",
+  "keywords": [
+    "salchipapa"
+  ],
+  "author": "cristianbgp <cristian.granda.pastor@gmail.com>",
+  "license": "MIT",
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
